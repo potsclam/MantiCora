@@ -1,4 +1,4 @@
-; Copyright (C) 2026 Matheus Potsclam Barro. GPL-3.0-only.
+﻿; Copyright (C) 2026 Matheus Potsclam Barro. GPL-3.0-only.
 #ifndef StageDir
   #error Supply /DStageDir with the generated preview package directory
 #endif
@@ -8,8 +8,8 @@
 [Setup]
 AppId={code:InstallIdentity}
 AppName=MantiCora (prévia)
-AppVersion=0.7.26
-AppVerName=MantiCora 0.7.26 (prévia)
+AppVersion=0.7.27
+AppVerName=MantiCora 0.7.27 (prévia)
 AppPublisher=Matheus Potsclam Barro
 DefaultDirName={localappdata}\Programs\MantiCora
 DefaultGroupName={code:InstallGroup}
@@ -20,7 +20,7 @@ PrivilegesRequired=lowest
 ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
 OutputDir={#OutputDir}
-OutputBaseFilename=MantiCora-0.7.26-setup-BASE-PREVIA
+OutputBaseFilename=MantiCora-0.7.27-setup-BASE-PREVIA
 LicenseFile={#StageDir}\LICENSE
 InfoBeforeFile={#StageDir}\PREVIA.txt
 Compression=lzma2/fast
@@ -32,7 +32,7 @@ RestartApplications=no
 [Files]
 Source: "{#StageDir}\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
 [Icons]
-Name: "{group}\MantiCora 0.7.26"; Filename: "{app}\MantiCora.exe"; WorkingDir: "{app}"; Comment: "MantiCora 0.7.26"
+Name: "{group}\MantiCora 0.7.27"; Filename: "{app}\MantiCora.exe"; WorkingDir: "{app}"; Comment: "MantiCora 0.7.27"
 [Run]
 Filename: "{app}\MantiCora.exe"; Description: "Abrir o MantiCora agora"; Flags: postinstall nowait skipifsilent unchecked
 [InstallDelete]
@@ -73,7 +73,7 @@ begin
   if (CurPageID = wpFinished) and DesktopShortcut.Checked and not WizardSilent then
   begin
     try
-      CreateShellLink(ExpandConstant('{userdesktop}\MantiCora.lnk'), 'MantiCora 0.7.26',
+      CreateShellLink(ExpandConstant('{userdesktop}\MantiCora.lnk'), 'MantiCora 0.7.27',
         ExpandConstant('{app}\MantiCora.exe'), '', ExpandConstant('{app}'),
         ExpandConstant('{app}\MantiCora.exe'), 0, SW_SHOWNORMAL);
     except
@@ -126,7 +126,7 @@ function UpdateReadyMemo(Space, NewLine, MemoUserInfoInfo, MemoDirInfo, MemoType
 begin
   Result := MemoDirInfo + NewLine + NewLine + MemoGroupInfo;
   if HasOldVersion then
-    Result := 'Atualizar MantiCora ' + PreviousVersion + ' para 0.7.26.' + NewLine +
+    Result := 'Atualizar MantiCora ' + PreviousVersion + ' para 0.7.27.' + NewLine +
       'A biblioteca e os oligos existentes serão preservados.' + NewLine + NewLine + Result;
 end;
 

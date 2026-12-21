@@ -1,5 +1,10 @@
 # Histórico público
 
+## 0.7.27
+
+- Ao excluir documentos e pastas, o MantiCora grava a cópia na lixeira e salva a biblioteca em segundo plano. A interface deixa de aguardar a compactação completa.
+- A lista de pastas passa por uma atualização a menos a cada exclusão.
+
 ## 0.7.26
 
 - Anotações nas montagens, remoção reversível de leituras e nova montagem com as fontes restantes.

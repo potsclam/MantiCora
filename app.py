@@ -21,7 +21,7 @@ from workflow_ui import WorkflowPanel
 from sequence_editor import SequenceEditor
 from interface_actions import InterfaceActions
 
-VERSION='0.7.26'
+VERSION='0.7.27'
 COLORS={'A':'#25883b','C':'#277bc3','G':'#343b48','T':'#d74747'}
 
 class App(InterfaceActions,tk.Tk):
@@ -270,8 +270,11 @@ class App(InterfaceActions,tk.Tk):
         self.after(200,self.activity_poll)
     def autosave_poll(self):
         if getattr(self,"_closing",False):return
+        self._flush_changes()
+        self.after(1000,self.autosave_poll)
+    def _flush_changes(self):
+        if getattr(self,"_closing",False):return
         from library_store import fingerprint
-        from core import project_data
         from oligo_library import store_for
         if not hasattr(self,'_save_events'):self._save_events=queue.Queue()
         try:
@@ -281,10 +284,12 @@ class App(InterfaceActions,tk.Tk):
             else:
                 self._autosave_failed=True;self.last_save_error=value;self.save_status.set('Falha ao salvar');self.save_library()
         except queue.Empty:pass
-        if self.library_store is not None and not getattr(self,'_save_thread',None) and fingerprint(self)!=self._saved_fingerprint:
+        if self.library_store is None or getattr(self,'_save_thread',None):return
+        fp=fingerprint(self)
+        if fp!=self._saved_fingerprint:
             try:
                 from library_store import detached_project
-                fp=fingerprint(self);payload=detached_project(self.docs,self.folders,self.library_store.base);payload['oligos']=store_for(self).all();payload['oligo_folders']=store_for(self).folders()
+                payload=detached_project(self.docs,self.folders,self.library_store.base);payload['oligos']=store_for(self).all();payload['oligo_folders']=store_for(self).folders()
                 from unified_recovery import protein_snapshot
                 payload['proteins']=protein_snapshot(self)
                 self.save_status.set('Salvando…')
@@ -293,7 +298,14 @@ class App(InterfaceActions,tk.Tk):
                     except Exception as e:self._save_events.put((False,str(e),saved_fp))
                 self._save_thread=threading.Thread(target=work,daemon=True);self._save_thread.start()
             except Exception:self.save_library()
-        self.after(1000,self.autosave_poll)
+    def _after_deletion(self):
+        # Trash is already durable. Reuse the single autosave worker and close barrier.
+        self.current=None
+        self.library_dirty=True
+        self.save_status.set('Alterações pendentes')
+        self.after_idle(self._flush_changes)
+        self.build_folders()
+        self.refresh(folders_built=True)
     def choose_import_folder(self,callback):
         win=tk.Toplevel(self);win.title('Pasta de destino');win.geometry('430x185');win.transient(self)
         ttk.Label(win,text='Escolha uma pasta de sequências ou crie uma nova.',padding=12).pack(fill='x')
@@ -348,7 +360,7 @@ class App(InterfaceActions,tk.Tk):
         docs=[d for d in self.docs if d.folder==old or d.folder.startswith(old+'/')];folders={f for f in self.folders if f==old or f.startswith(old+'/')}
         try:trash_documents(self,docs,folders)
         except Exception as e:self.error(e);return
-        ids={d.uid for d in docs};self.docs=[d for d in self.docs if d.uid not in ids];self.folders-=folders;self.active_folder=None;self.current=None;self.build_folders();self.refresh();self.save_library()
+        ids={d.uid for d in docs};self.docs=[d for d in self.docs if d.uid not in ids];self.folders-=folders;self.active_folder=None;self._after_deletion()
     def move_documents(self):
         ids=list(map(int,self.table.selection()))
         if not ids:self.error('Selecione documentos na tabela.');return
@@ -359,7 +371,7 @@ class App(InterfaceActions,tk.Tk):
             for i in ids:self.docs[i].folder=cb.get()
             self.library_dirty=True;win.destroy();self.current=None;self.build_folders();self.refresh()
         ttk.Button(body,text='Mover',command=apply,style='Accent.TButton').pack(anchor='e',pady=8)
-    def refresh(self,select=None):
+    def refresh(self,select=None,*,folders_built=False):
         from linked_analysis import analysis_state
         for doc in self.docs:
             if doc.analysis:analysis_state(doc,self.docs)
@@ -371,7 +383,8 @@ class App(InterfaceActions,tk.Tk):
             from library_icons import badge,file_kind
             self.table.insert('','end',iid=str(i),values=document_values(d),image=badge(self,file_kind(d)))
         if self.table.sort_column:self.table.sort_by(self.table.sort_column,toggle=False)
-        self.count.config(text='');self.folder_counts()
+        self.count.config(text='')
+        if not folders_built:self.folder_counts()
         if select is not None and self.table.exists(str(select)):self.table.selection_set(str(select));self.table.focus(str(select));self.current=select
         else:self.current=None
         self.render()
@@ -597,7 +610,7 @@ class App(InterfaceActions,tk.Tk):
         try:trash_documents(self,[self.docs[i] for i in ids])
         except Exception as e:self.error(e);return
         for i in ids:del self.docs[i]
-        self.current=None;self.library_dirty=True;self.build_folders();self.refresh();self.save_library()
+        self._after_deletion()
     def close(self):
         if self.busy or getattr(self,'importing',False):messagebox.showinfo('MantiCora','Aguarde a análise ou importação terminar antes de fechar.',parent=self);return
         from shutdown_ui import close_app

@@ -6,7 +6,7 @@
 
 MantiCora é um aplicativo desktop de bioinformática para Windows, desenvolvido por **Matheus Potsclam Barro**. Reúne organização de sequências, oligos e proteínas, edição e integração com ferramentas de análise molecular.
 
-**Versão 0.7.26 — [Releases para Windows](https://github.com/potsclam/MantiCora/releases).** Esta pasta não contém instalador, bibliotecas pessoais, dados experimentais ou motores externos. Não é uma declaração de versão 1.0 estável.
+**Versão 0.7.27 — [Releases para Windows](https://github.com/potsclam/MantiCora/releases).** Esta pasta não contém instalador, bibliotecas pessoais, dados experimentais ou motores externos. Não é uma declaração de versão 1.0 estável.
 
 ## Funcionalidades
 
@@ -68,5 +68,5 @@ Código próprio: **GPL-3.0-only**, conforme [LICENSE](LICENSE) e [COPYRIGHT.md]
 
 ### Revisão da montagem
 
-Anotações vinculadas com orientação, seleção de leituras por Ctrl/Shift, remoção reversível e nova montagem a partir das fontes restantes. Veja as instruções em [LEIA_ME.md](LEIA_ME.md). A versão 0.7.26 inclui essas alterações e consulta o GitHub para baixar novas versões. As preferências ficam no menu Ajuda.
+Anotações vinculadas com orientação, seleção de leituras por Ctrl/Shift, remoção reversível e nova montagem a partir das fontes restantes. Veja as instruções em [LEIA_ME.md](LEIA_ME.md). A versão 0.7.27 inclui essas alterações e consulta o GitHub para baixar novas versões. As preferências ficam no menu Ajuda.
 

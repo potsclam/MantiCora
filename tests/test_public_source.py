@@ -8,7 +8,7 @@ class PublicSourceTests(unittest.TestCase):
  def test_version_and_no_bundled_engines(self):
   tree=ast.parse((ROOT/'app.py').read_text(encoding='utf-8'))
   value=next(n.value.value for n in tree.body if isinstance(n,ast.Assign) and any(isinstance(t,ast.Name) and t.id=='VERSION' for t in n.targets))
-  self.assertEqual(value,'0.7.26');self.assertFalse((ROOT/'engines').exists())
+  self.assertEqual(value,'0.7.27');self.assertFalse((ROOT/'engines').exists())
  def test_cap3_external_configuration(self):
   import engines_api
   with tempfile.TemporaryDirectory() as folder:

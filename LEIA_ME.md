@@ -1,12 +1,12 @@
 > Esta entrega contém apenas código e recursos. As referências abaixo ao instalador descrevem os testes da prévia pessoal; não há instalador público neste repositório.
 
-# MantiCora 0.7.26 — guia de uso
+# MantiCora 0.7.27 — guia de uso
 
 Atualizado em 26/11/2026. Publicação preliminar de código para Windows x64. Autor: Matheus Potsclam Barro. Código próprio GPLv3. Para compilar e distribuir, consulte [DISTRIBUICAO.md](DISTRIBUICAO.md).
 
 ## Instalar e atualizar
 
-Execute `MantiCora-0.7.26-setup.exe` com o programa fechado. O instalador por usuário reconhece a instalação registrada anterior e atualiza os arquivos da aplicação. Na tela final, criar atalho na área de trabalho e abrir o programa são opções independentes. O menu Ajuda permite consultar o GitHub e desativar o download automático. Feche o aplicativo antes de executar a atualização baixada. A biblioteca fica fora da pasta do aplicativo e é preservada por atualização/desinstalação.
+Execute `MantiCora-0.7.27-setup.exe` com o programa fechado. O instalador por usuário reconhece a instalação registrada anterior e atualiza os arquivos da aplicação. Na tela final, criar atalho na área de trabalho e abrir o programa são opções independentes. O menu Ajuda permite consultar o GitHub e desativar o download automático. Feche o aplicativo antes de executar a atualização baixada. A biblioteca fica fora da pasta do aplicativo e é preservada por atualização/desinstalação.
 
 O instalador pessoal usado nos testes incluía esses motores, mas NÃO acompanha esta publicação. Neste repositório, instale Python/dependências e configure os motores separadamente; veja README.md. SPAdes Windows é uma adaptação independente experimental; a alternativa WSL exige instalação externa. A redistribuição pública do CAP3 continua pendente de esclarecimento; esta prévia não é uma publicação pública.
 
