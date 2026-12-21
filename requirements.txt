@@ -1,0 +1,5 @@
+biopython==1.88
+numpy==2.5.4
+matplotlib==3.11.2
+primer3-py==2.4.0
+Pillow==13.0.0

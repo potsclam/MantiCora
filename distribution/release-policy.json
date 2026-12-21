@@ -1,0 +1,13 @@
+{
+  "application_license": "GPL-3.0-only",
+  "copyright_holder": "Matheus Potsclam Barro",
+  "source_release": "0.7.25 source-only; no third-party executable or runtime distributed",
+  "public_release_blockers": [
+    "Public binary packages require separate corresponding-source and native-license review.",
+    "CAP3 executable must not be included without clarified redistribution terms.",
+    "Final installer must be tested on a clean Windows environment."
+  ],
+  "external_engine_binaries": "None in this repository; user configures external tools",
+  "cap3_integration": "Adapter retained, executable excluded. Author reply pending.",
+  "artwork": "Original supplied by Matheus Potsclam Barro; generated adaptations credited in assets/README.md. Code GPL does not automatically license artwork."
+}

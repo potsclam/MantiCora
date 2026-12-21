@@ -1,0 +1,10 @@
+{
+  "upstream_commit": "67ab1c7",
+  "commit": "dd8a4c6c168af05ac30293532ef83e208fcbbb50",
+  "python": "3.11.9",
+  "installer_sha256": "0e2b1e314343fc047cb8a94b0e0010e4b6e7a07405d747dce8fe96bf54875f9c",
+  "name": "spades-native",
+  "source": "https://github.com/MrMufasii/SPAdes-for-Windows",
+  "version": "4.3.0-dev",
+  "status": "independent experimental Windows port"
+}

@@ -1,0 +1,413 @@
+{
+  "scope": "Private 0.7.25 installer review; not a binary redistribution clearance",
+  "license_evidence": [
+    {
+      "path": "engines/cap3/COPYING.Cygwin",
+      "present": true,
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "engines/cap3/CYGWIN_LICENSE",
+      "present": true,
+      "sha256": "794433752103cf4bbb4a84a1bdb8fbc150abb1762704bb35fecc9f7f820be984",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "engines/blast/ncbi-blast-2.17.0+/LICENSE",
+      "present": true,
+      "sha256": "03e41388b1a72f2d0830d9fbce8906183e242cfd381f91f7e5a08bb7be1304ad",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "engines/mrbayes/MrBayes-3.2.7-WIN/doc/COPYING",
+      "present": true,
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/Python_LICENSE.txt",
+      "present": true,
+      "sha256": "886a0ead2d89030ee62dbff52b04e47ab91998341295bb9c56fb952b4e081c7a",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/cycler-0.12.1.dist-info/LICENSE",
+      "present": true,
+      "sha256": "f1218143d766da3fea66f13396b7f15df46a83303f29bf96ba6e98eb4d42f408",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/matplotlib-3.11.2.dist-info/LICENSE",
+      "present": true,
+      "sha256": "822e8e528147569a41975592aee19c11992ab667ba50451cd929031d5fc74491",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/numpy-2.3.5.dist-info/LICENSE.txt",
+      "present": true,
+      "sha256": "596b953e1dcbe829b32ae444387efa15003fc6abdeca8a2179f364a6364c286e",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/Primer3/LICENSE",
+      "present": true,
+      "sha256": "2814547f68dde6e73d372e0fecc68c3590d2b6dbb2031c0fb8be861bb2b5b9c3",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/six-1.17.0.dist-info/LICENSE",
+      "present": true,
+      "sha256": "4375ba20e2b9c6c4e7cad2940a628fd90e95cc3d50ee92aae755715d8ba1fbd0",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/biopython-1.88.dist-info/licenses/LICENSE.rst",
+      "present": true,
+      "sha256": "18e727a6042b88f60cb7c53c97478ce007c34cdd474420d51b6404c8f8b64ed3",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/certifi-2026.10.19.dist-info/licenses/LICENSE",
+      "present": true,
+      "sha256": "e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/charset_normalizer-3.5.2.dist-info/licenses/LICENSE",
+      "present": true,
+      "sha256": "18577485d3704f1a479ded8e573c0976cfed315fd2fd17983fa988da4c2f70d1",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/contourpy-1.4.0.dist-info/licenses/LICENSE",
+      "present": true,
+      "sha256": "0e55e86a8fbf3e9b482ae8dc9e111e1b0dc09a7d300e7f480dda68c1125ed614",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/fonttools-4.68.0.dist-info/licenses/LICENSE",
+      "present": true,
+      "sha256": "22bef80697ecfaa17f97e62b9a26dfa12820be05583e8dd12ad169b241274c99",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/fonttools-4.68.0.dist-info/licenses/LICENSE.external",
+      "present": true,
+      "sha256": "b082a5f86775b2641f01bccb8b9c82908481de5f502bb254b1e13bfc2a9f303d",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/kiwisolver-1.5.1.dist-info/licenses/LICENSE",
+      "present": true,
+      "sha256": "b24c2bf6185f31a124ad6bacccae3071bdc7ad7882de00b00110aa62abb76a15",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/numpy-2.5.4.dist-info/licenses/LICENSE.txt",
+      "present": true,
+      "sha256": "a804dff0ead9fadc5293456410bcbfc32bf024be9c4513459663fb7b442d2341",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/numpy-2.5.4.dist-info/licenses/numpy/ma/LICENSE",
+      "present": true,
+      "sha256": "d78dbb208b80d92b4d333e41a4baae50d12444f46e53199fa7726a91de6e2da7",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/numpy-2.5.4.dist-info/licenses/numpy/random/LICENSE.md",
+      "present": true,
+      "sha256": "b4bc2f4fa1c95778f1ed3dd8f14706bece399475b978f9f34b5d3cd72521b48a",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/numpy-2.5.4.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
+      "present": true,
+      "sha256": "8db000e158c162e7249787852d8c69764706502ccee725c06641b31c1e95c8af",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/numpy-2.5.4.dist-info/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
+      "present": true,
+      "sha256": "19060ef465e1797d682ee0fc3081bd25ab1395e995e43d25c9d13c95d9a3cd6b",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/numpy-2.5.4.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
+      "present": true,
+      "sha256": "cf5619f25b112d5ce7c896efffc8e610bcb345dfadcc19f2c1460aa48fff2c9e",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/numpy-2.5.4.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md",
+      "present": true,
+      "sha256": "92c10699884321f1c2947fe2a70ab23b0fbf1507f756d89dd08f38c61fc3d4fa",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/numpy-2.5.4.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md",
+      "present": true,
+      "sha256": "41190663b77bee5302386495a07b7eabfbfa571aa0ae2f11da6764162062fc4f",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/numpy-2.5.4.dist-info/licenses/numpy/random/src/philox/LICENSE.md",
+      "present": true,
+      "sha256": "322ac46d870c8aeead6c53adcccc839296fb3c8e456eae155081297daf7f8013",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/numpy-2.5.4.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
+      "present": true,
+      "sha256": "28cad82ce1379dc529df30da78ec012d7d0d1d576b03ddcb93388aee53659f59",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/numpy-2.5.4.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md",
+      "present": true,
+      "sha256": "454ec7350e478e037061850b67395753b425b1cb0a34bbc26290b020bf89d763",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/numpy-2.5.4.dist-info/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt",
+      "present": true,
+      "sha256": "d544761558b510866c21f7e8a2d5716fca76e0b98117e3b6b86314db7244d150",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/numpy-2.5.4.dist-info/licenses/numpy/_core/src/highway/LICENSE",
+      "present": true,
+      "sha256": "d208152e2777ffd0126eacc1bd21c0320d69e4e6b622d21a2a12a47e8ef73763",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/numpy-2.5.4.dist-info/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+      "present": true,
+      "sha256": "b0fd592d4ead563148e3977e7b589169d46a5ef2ff133c755a81af880a3fc919",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/numpy-2.5.4.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
+      "present": true,
+      "sha256": "aea41976c720f91bd19725c16916a1ace40eb1ea42620d340e587a5de4bbcea0",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/numpy-2.5.4.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+      "present": true,
+      "sha256": "a732977853530066790c42817087f4829b518dd98d340c916acbfd227e39d3cb",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/numpy-2.5.4.dist-info/licenses/numpy/_core/src/umath/svml/LICENSE",
+      "present": true,
+      "sha256": "585483905b13d4b42f800c55ba99e89d6e2e33ccd5f503e201c07531d148ff41",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/packaging-26.3.dist-info/licenses/LICENSE",
+      "present": true,
+      "sha256": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/packaging-26.3.dist-info/licenses/LICENSE.APACHE",
+      "present": true,
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/packaging-26.3.dist-info/licenses/LICENSE.BSD",
+      "present": true,
+      "sha256": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/pillow-13.0.0.dist-info/licenses/LICENSE",
+      "present": true,
+      "sha256": "988ffe8ab3480b0f4e9a0ab2702bffd73d9fb6b47198043fb3ba101a62fac236",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/pyparsing-3.3.3.dist-info/licenses/LICENSE",
+      "present": true,
+      "sha256": "a5425f9dc14ac74d4c5f0b679e941f2442e32cca7452a4418d5b1a49893ebe4e",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/python_dateutil-3.0.0.dist-info/licenses/LICENSE",
+      "present": true,
+      "sha256": "ba00f51a0d92823b5a1cde27d8b5b9d2321e67ed8da9bc163eff96d5e17e577e",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/python_dateutil-4.0.0.dist-info/licenses/LICENSE",
+      "present": true,
+      "sha256": "ba00f51a0d92823b5a1cde27d8b5b9d2321e67ed8da9bc163eff96d5e17e577e",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/tzdata-2026.5.dist-info/licenses/LICENSE",
+      "present": true,
+      "sha256": "df58f69ea88683035d720b5375bcef0cf5aeaa98a1d098d572e0992c378deb46",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/tzdata-2026.5.dist-info/licenses/licenses/LICENSE_APACHE",
+      "present": true,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/tzdata-2026.6.dist-info/licenses/LICENSE",
+      "present": true,
+      "sha256": "df58f69ea88683035d720b5375bcef0cf5aeaa98a1d098d572e0992c378deb46",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "THIRD_PARTY/tzdata-2026.6.dist-info/licenses/licenses/LICENSE_APACHE",
+      "present": true,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "_internal/_tk_data/license.terms",
+      "present": true,
+      "sha256": "0d1e4405f6273f091732764ed89b57066be63ce64869be6c71ea337dc4f2f9b5",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "_internal/matplotlib/mpl-data/fonts/ttf/LICENSE_DEJAVU",
+      "present": true,
+      "sha256": "d75938dec098f06f0ac3c00853065d94f020be1c3c62ef1dc2975ba15b4d9b0e",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "_internal/matplotlib/mpl-data/fonts/ttf/LICENSE_STIX",
+      "present": true,
+      "sha256": "bab3d31dfef07f483624f2f65f2711e76065b8e7273278b1c071ede1041c9959",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "_internal/numpy-2.5.4.dist-info/licenses/LICENSE.txt",
+      "present": true,
+      "sha256": "a804dff0ead9fadc5293456410bcbfc32bf024be9c4513459663fb7b442d2341",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "_internal/numpy-2.5.4.dist-info/licenses/numpy/ma/LICENSE",
+      "present": true,
+      "sha256": "d78dbb208b80d92b4d333e41a4baae50d12444f46e53199fa7726a91de6e2da7",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "_internal/numpy-2.5.4.dist-info/licenses/numpy/random/LICENSE.md",
+      "present": true,
+      "sha256": "b4bc2f4fa1c95778f1ed3dd8f14706bece399475b978f9f34b5d3cd72521b48a",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "_internal/numpy-2.5.4.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
+      "present": true,
+      "sha256": "8db000e158c162e7249787852d8c69764706502ccee725c06641b31c1e95c8af",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "_internal/numpy-2.5.4.dist-info/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
+      "present": true,
+      "sha256": "19060ef465e1797d682ee0fc3081bd25ab1395e995e43d25c9d13c95d9a3cd6b",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "_internal/numpy-2.5.4.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
+      "present": true,
+      "sha256": "cf5619f25b112d5ce7c896efffc8e610bcb345dfadcc19f2c1460aa48fff2c9e",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "_internal/numpy-2.5.4.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md",
+      "present": true,
+      "sha256": "92c10699884321f1c2947fe2a70ab23b0fbf1507f756d89dd08f38c61fc3d4fa",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "_internal/numpy-2.5.4.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md",
+      "present": true,
+      "sha256": "41190663b77bee5302386495a07b7eabfbfa571aa0ae2f11da6764162062fc4f",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "_internal/numpy-2.5.4.dist-info/licenses/numpy/random/src/philox/LICENSE.md",
+      "present": true,
+      "sha256": "322ac46d870c8aeead6c53adcccc839296fb3c8e456eae155081297daf7f8013",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "_internal/numpy-2.5.4.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
+      "present": true,
+      "sha256": "28cad82ce1379dc529df30da78ec012d7d0d1d576b03ddcb93388aee53659f59",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "_internal/numpy-2.5.4.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md",
+      "present": true,
+      "sha256": "454ec7350e478e037061850b67395753b425b1cb0a34bbc26290b020bf89d763",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "_internal/numpy-2.5.4.dist-info/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt",
+      "present": true,
+      "sha256": "d544761558b510866c21f7e8a2d5716fca76e0b98117e3b6b86314db7244d150",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "_internal/numpy-2.5.4.dist-info/licenses/numpy/_core/src/highway/LICENSE",
+      "present": true,
+      "sha256": "d208152e2777ffd0126eacc1bd21c0320d69e4e6b622d21a2a12a47e8ef73763",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "_internal/numpy-2.5.4.dist-info/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+      "present": true,
+      "sha256": "b0fd592d4ead563148e3977e7b589169d46a5ef2ff133c755a81af880a3fc919",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "_internal/numpy-2.5.4.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
+      "present": true,
+      "sha256": "aea41976c720f91bd19725c16916a1ace40eb1ea42620d340e587a5de4bbcea0",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "_internal/numpy-2.5.4.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+      "present": true,
+      "sha256": "a732977853530066790c42817087f4829b518dd98d340c916acbfd227e39d3cb",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "_internal/numpy-2.5.4.dist-info/licenses/numpy/_core/src/umath/svml/LICENSE",
+      "present": true,
+      "sha256": "585483905b13d4b42f800c55ba99e89d6e2e33ccd5f503e201c07531d148ff41",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "_internal/primer3/src/libprimer3/LICENSE.txt",
+      "present": true,
+      "sha256": "9f2e250993c6206fac643824e05e5a0d7d3e0895d9e09a5ce4b12bc2610afc11",
+      "matches_previous_inventory": true
+    },
+    {
+      "path": "_internal/primer3_py-2.4.0.dist-info/licenses/LICENSE",
+      "present": true,
+      "sha256": "2814547f68dde6e73d372e0fecc68c3590d2b6dbb2031c0fb8be861bb2b5b9c3",
+      "matches_previous_inventory": true
+    }
+  ],
+  "python_source_archives_verified": 22,
+  "remaining": [
+    "Complete corresponding sources/build materials for Windows MAFFT/Cygwin, IQ-TREE, MrBayes and native libraries not established by these hashes",
+    "CAP3 redistribution clarification pending",
+    "SPAdes port snapshot does not establish correspondence of all bundled native dependencies"
+  ]
+}

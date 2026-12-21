@@ -1,0 +1,229 @@
+MAFFT — 7.526
+Alinhamento múltiplo
+Katoh, K.; Standley, D. M. (2013). MAFFT multiple sequence alignment software version 7: improvements in performance and usability. Molecular Biology and Evolution, 30, 772–780. DOI: 10.1093/molbev/mst010
+https://mafft.cbrc.jp/alignment/software/
+
+IQ-TREE 2 — 2.4.0
+Filogenia por máxima verossimilhança
+Minh, B. Q. et al. (2020). IQ-TREE 2: New Models and Efficient Methods for Phylogenetic Inference in the Genomic Era. Molecular Biology and Evolution, 37, 1530–1534. DOI: 10.1093/molbev/msaa015
+https://iqtree.github.io/iqtree2/
+
+ModelFinder — 2.4.0
+Seleção de modelos; componente do IQ-TREE
+Kalyaanamoorthy, S. et al. (2017). ModelFinder: fast model selection for accurate phylogenetic estimates. Nature Methods, 14, 587–589. DOI: 10.1038/nmeth.4285
+https://www.iqtree.org/ModelFinder/
+
+UFBoot2 — 2.4.0
+Suporte ultrarrápido, quando selecionado no IQ-TREE
+Hoang, D. T. et al. (2018). UFBoot2: Improving the Ultrafast Bootstrap Approximation. Molecular Biology and Evolution, 35, 518–522. DOI: 10.1093/molbev/msx281
+https://iqtree.github.io/doc/Tutorial
+
+MrBayes — 3.2.7
+Filogenia bayesiana
+Ronquist, F. et al. (2012). MrBayes 3.2: Efficient Bayesian Phylogenetic Inference and Model Choice Across a Large Model Space. Systematic Biology, 61, 539–542. DOI: 10.1093/sysbio/sys029
+https://nbisweden.github.io/MrBayes/manual.html
+
+CAP3 — VersionDate 12/21/07
+Montagem de novo; integração mantida
+Huang, X.; Madan, A. (1999). CAP3: A DNA Sequence Assembly Program. Genome Research, 9, 868–877. DOI: 10.1101/gr.9.9.868
+https://faculty.sites.iastate.edu/xqhuang/cap3-and-pcap-sequence-and-genome-assembly-programs
+
+BLAST+ — 2.17.0+
+Busca local de similaridade
+Camacho, C. et al. (2009). BLAST+: architecture and applications. BMC Bioinformatics, 10, 421. DOI: 10.1186/1471-2105-10-421
+https://blast.ncbi.nlm.nih.gov/
+
+Primer3 — 2.4.0
+Desenho de iniciadores via primer3-py; versão do wrapper
+Untergasser, A. et al. (2012). Primer3—new capabilities and interfaces. Nucleic Acids Research, 40, e115. DOI: 10.1093/nar/gks596
+https://primer3.org/
+
+Biopython — 1.88
+Leitura e escrita de sequências e operações biológicas
+Cock, P. J. A. et al. (2009). Biopython: freely available Python tools for computational molecular biology and bioinformatics. Bioinformatics, 25, 1422–1423. DOI: 10.1093/bioinformatics/btp163
+https://biopython.org/
+
+NumPy — 2.5.4
+Operações numéricas
+Harris, C. R. et al. (2020). Array programming with NumPy. Nature, 585, 357–362. DOI: 10.1038/s41586-020-2649-2
+https://numpy.org/citing-numpy/
+
+Matplotlib — 3.11.2
+Gráficos e exportação de figuras
+Hunter, J. D. (2007). Matplotlib: A 2D Graphics Environment. Computing in Science & Engineering, 9, 90–95. DOI: 10.1109/MCSE.2007.55
+https://matplotlib.org/stable/project/citing.html
+
+SPAdes — 4.3.0-dev
+Montagem NGS; adaptação independente nativa Windows incluída
+Bankevich, A. et al. (2012). SPAdes: A New Genome Assembly Algorithm and Its Applications to Single-Cell Sequencing. Journal of Computational Biology, 19, 455–477. DOI: 10.1089/cmb.2012.0021
+https://github.com/ablab/spades
+
+primer3-py — 2.4.0
+Execução / dependência transitiva
+Projeto e documentação oficial. https://github.com/libnano/primer3-py
+Licença: GPL-2.0-or-later
+https://github.com/libnano/primer3-py
+
+pillow — 13.0.0
+Execução / dependência transitiva
+Projeto e documentação oficial. https://pillow.readthedocs.io/en/stable/releasenotes/index.html
+Licença: MIT-CMU
+https://pillow.readthedocs.io/en/stable/releasenotes/index.html
+
+contourpy — 1.4.0
+Execução / dependência transitiva
+Projeto e documentação oficial. https://github.com/contourpy/contourpy
+Licença: BSD-3-Clause
+https://github.com/contourpy/contourpy
+
+cycler — 0.12.1
+Execução / dependência transitiva
+Projeto e documentação oficial. https://matplotlib.org/cycler/
+Licença: BSD-3-Clause (texto local)
+https://matplotlib.org/cycler/
+
+fonttools — 4.68.0
+Execução / dependência transitiva
+Projeto e documentação oficial. http://github.com/fonttools/fonttools
+Licença: MIT
+http://github.com/fonttools/fonttools
+
+kiwisolver — 1.5.1
+Execução / dependência transitiva
+Projeto e documentação oficial. https://github.com/nucleic/kiwi
+Licença: BSD-3-Clause (texto local)
+https://github.com/nucleic/kiwi
+
+packaging — 26.3
+Execução / dependência transitiva
+Projeto e documentação oficial. https://packaging.pypa.io/
+Licença: Apache-2.0 OR BSD-2-Clause
+https://packaging.pypa.io/
+
+pyparsing — 3.3.3
+Execução / dependência transitiva
+Projeto e documentação oficial. https://pyparsing-docs.readthedocs.io/en/latest/
+Licença: MIT
+https://pyparsing-docs.readthedocs.io/en/latest/
+
+python-dateutil — 4.0.0
+Execução / dependência transitiva
+Projeto e documentação oficial. https://github.com/dateutil/dateutil
+Licença: BSD-3-Clause
+https://github.com/dateutil/dateutil
+
+six — 1.17.0
+Execução / dependência transitiva
+Projeto e documentação oficial. https://github.com/benjaminp/six
+Licença: MIT
+https://github.com/benjaminp/six
+
+certifi — 2026.10.19
+Execução / dependência transitiva
+Projeto e documentação oficial. https://github.com/certifi/python-certifi
+Licença: MPL-2.0
+https://github.com/certifi/python-certifi
+
+charset-normalizer — 3.5.2
+Execução / dependência transitiva
+Projeto e documentação oficial. https://github.com/jawah/charset_normalizer/blob/master/CHANGELOG.md
+Licença: MIT
+https://github.com/jawah/charset_normalizer/blob/master/CHANGELOG.md
+
+tzdata — 2026.6
+Execução / dependência transitiva
+Projeto e documentação oficial. https://github.com/python/tzdata
+Licença: Apache-2.0
+https://github.com/python/tzdata
+
+pyinstaller — 6.22.3
+Compilação
+Projeto e documentação oficial. https://pyinstaller.org
+Licença: GPLv2-or-later with a special exception which allows to use PyInstaller to build and distribute non-free programs (including commercial ones)
+https://pyinstaller.org
+
+pyinstaller-hooks-contrib — 2026.9
+Compilação
+Projeto e documentação oficial. https://github.com/pyinstaller/pyinstaller-hooks-contrib
+Licença: License :: OSI Approved :: Apache Software License; License :: OSI Approved :: GNU General Public License v2 (GPLv2)
+https://github.com/pyinstaller/pyinstaller-hooks-contrib
+
+altgraph — 0.17.5
+Compilação
+Projeto e documentação oficial. https://altgraph.readthedocs.io
+Licença: MIT
+https://altgraph.readthedocs.io
+
+pefile — 2024.8.26
+Compilação
+Projeto e documentação oficial. https://github.com/erocarrera/pefile
+Licença: MIT
+https://github.com/erocarrera/pefile
+
+pywin32-ctypes — 0.2.3
+Compilação
+Projeto e documentação oficial. https://github.com/enthought/pywin32-ctypes
+Licença: BSD-3-Clause
+https://github.com/enthought/pywin32-ctypes
+
+setuptools — 84.2.1
+Compilação
+Projeto e documentação oficial. https://github.com/pypa/setuptools
+Licença: MIT
+https://github.com/pypa/setuptools
+
+Inno Setup — 7.1.1 x64
+Compilação do instalador
+Projeto e documentação oficial. https://jrsoftware.org/inno-setup
+Licença: Inno Setup License
+https://jrsoftware.org/inno-setup
+
+Python — 3.12.14
+Linguagem e interpretador
+Documentação do projeto: https://www.python.org/
+https://www.python.org/
+
+Tkinter / Tcl / Tk — Consultar runtime
+Interface gráfica
+Documentação do projeto: https://docs.python.org/3/library/tkinter.html
+https://docs.python.org/3/library/tkinter.html
+
+SQLite — Consultar runtime
+Banco de dados local
+Documentação do projeto: https://www.sqlite.org/
+https://www.sqlite.org/
+
+zlib — Consultar runtime
+Compactação dos projetos e arquivos
+Documentação do projeto: https://zlib.net/
+https://zlib.net/
+
+Cygwin — Conforme pacote de cada motor
+Runtime do CAP3 e ferramentas Windows
+Documentação do projeto: https://www.cygwin.com/
+https://www.cygwin.com/
+
+GNU Bash / Coreutils — Conforme pacote MAFFT
+Utilitários distribuídos com MAFFT Windows
+Documentação do projeto: https://www.gnu.org/software/
+https://www.gnu.org/software/
+
+OpenBLAS / LAPACK — Conforme pacote NumPy
+Bibliotecas numéricas; conferir inventário do binário
+Documentação do projeto: https://www.openblas.net/
+https://www.openblas.net/
+
+DejaVu / STIX — Conforme pacote Matplotlib
+Fontes para gráficos
+Documentação do projeto: https://matplotlib.org/stable/users/explain/text/fonts.html
+https://matplotlib.org/stable/users/explain/text/fonts.html
+
+SPAdes for Windows — 4.3.0-dev · dd8a4c6c168a
+Port independente; MinGW-w64, bibliotecas estáticas e Python 3.11.9 embarcado
+Documentação do projeto: https://github.com/MrMufasii/SPAdes-for-Windows
+https://github.com/MrMufasii/SPAdes-for-Windows
+
+Windows / WSL — Sistema do usuário
+WSL somente para SPAdes opcional
+Documentação do projeto: https://learn.microsoft.com/windows/wsl/
+https://learn.microsoft.com/windows/wsl/

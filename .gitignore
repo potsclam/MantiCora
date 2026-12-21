@@ -1,0 +1,60 @@
+# Python / environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+# Build artifacts and external tools
+/build/
+/dist/
+/Windows/
+/engines/
+/THIRD_PARTY/
+/work/
+*.spec
+*.exe
+*.dll
+*.pyd
+*.msi
+*.zip
+*.tar.gz
+*.whl
+# Local libraries, analyses, imports and recovery
+/analyses/
+/imports/
+/backups/
+/settings/
+/data/
+/work-local-test/
+*.sqlite*
+*.db
+*.db-*
+*.seqstudio.json
+*.recovery.json
+*.log
+engines.json
+appearance.json
+library.version
+startup.json
+# Private credentials and machine settings
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.pem
+*.key
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+# Experimental input data (synthetic fixtures should be explicitly reviewed)
+*.ab1
+*.fasta
+*.fa
+*.fna
+*.fastq
+*.fq
+*.gb
+*.gbk
